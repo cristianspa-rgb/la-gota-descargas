@@ -1,5 +1,5 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>La Gota</title>
 <style>body{font-family:system-ui,sans-serif;background:#2f3d2c;color:#f3ecd6;text-align:center;padding:40px 18px}a{display:inline-block;background:#ffd970;color:#2b2a1e;padding:14px 26px;border-radius:18px;font-size:20px;font-weight:700;text-decoration:none;margin-top:16px}img{width:150px;border-radius:30px}</style></head>
-<body><img src="icono.png" alt=""><h1>La Gota</h1><p id="v">Cuida el último refugio de los ajolotes.</p><a href="LaGota.apk" download>⬇️ Descargar para Android</a>
-<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Versión '+j.v+(j.notas?' · '+j.notas:'')})</script></body></html>
+<body><img src="icono.png" alt=""><h1>La Gota</h1><p id="v">Cuida el último refugio de los ajolotes.</p><a id="d" href="LaGota.apk" download>⬇️ Descargar para Android</a>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Versión '+j.v+(j.notas?' · '+j.notas:'');document.getElementById('d').href=j.apk})</script></body></html>
